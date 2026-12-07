@@ -47,13 +47,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // ===== TYPING EFFECT =====
     function typeGreeting() {
+        const greetingChars = Array.from(greetingText);
+
+    function typeGreeting() {
         const greetingElement = document.querySelector('#birthday-content .greeting');
         if (!greetingElement) return;
 
-        if (charIndex < greetingText.length) {
-            greetingElement.textContent += greetingText.charAt(charIndex);
+        if (charIndex < greetingChars.length) {
+            greetingElement.textContent += greetingChars[charIndex];
             charIndex++;
-            setTimeout(typeGreeting, 100);
+            setTimeout(typeGreeting, 100);;
         }
     }
 
