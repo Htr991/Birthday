@@ -23,7 +23,16 @@
         <div class="loading-heart">💖</div>
         <div class="loading-text">Загрузка магии...</div>
     </div>
-
+<div id="loading-screen" class="loading-screen">
+        <div class="loading-heart">💖</div>
+        <div class="loading-text">Загрузка магии...</div>
+    </div>
+    <script>
+        setTimeout(function () {
+            var s = document.getElementById('loading-screen');
+            if (s) s.classList.add('hidden');
+        }, 2500);
+    </script>
     <audio id="bgMusic" loop preload="none">
         <source src="hbd.mp3" type="audio/mpeg">
     </audio>
