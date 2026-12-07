@@ -56,20 +56,22 @@ document.addEventListener('DOMContentLoaded', function() {
 
     
 
-    // ===== TYPING EFFECT =====
-    function typeGreeting() {
-        const greetingChars = Array.from(greetingText);
+   // ===== TYPING EFFECT =====
+const greetingChars = Array.from(greetingText);
 
-    function typeGreeting() {
-        const greetingElement = document.querySelector('#birthday-content .greeting');
-        if (!greetingElement) return;
+function typeGreeting() {
+    const greetingElement = document.querySelector(
+        '#birthday-content .greeting'
+    );
 
-        if (charIndex < greetingChars.length) {
-            greetingElement.textContent += greetingChars[charIndex];
-            charIndex++;
-            setTimeout(typeGreeting, 100);;
-        }
+    if (!greetingElement) return;
+
+    if (charIndex < greetingChars.length) {
+        greetingElement.textContent += greetingChars[charIndex];
+        charIndex++;
+        setTimeout(typeGreeting, 100);
     }
+}
 
     // ===== FLOATING ELEMENTS =====
     function createFloating() {
