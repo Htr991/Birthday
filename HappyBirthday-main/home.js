@@ -2,7 +2,18 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     // ===== LOADING SCREEN =====
+    // ===== LOADING SCREEN =====
     const loadingScreen = document.getElementById('loading-screen');
+
+    function hideLoading() {
+        if (loadingScreen) loadingScreen.classList.add('hidden');
+    }
+
+    // Скрываем сразу после построения страницы, не ждём картинки и музыку
+    setTimeout(hideLoading, 800);
+    // Подстраховка на случай любых сбоев
+    window.addEventListener('load', hideLoading);
+    setTimeout(hideLoading, 3000);
 
     // Hide loading screen when everything is ready
     window.addEventListener('load', function() {
