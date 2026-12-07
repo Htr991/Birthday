@@ -13,8 +13,7 @@
     <link rel="preload" as="image" href="photo-3.jpg">
     <link rel="preload" as="image" href="gif1.gif">
     <link rel="preload" as="image" href="gif2.gif">
-    <!-- Preload Audio -->
-    <link rel="preload" as="audio" href="hbd.mp3">
+   
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <link rel="stylesheet" href="home.css">
 </head>
@@ -25,7 +24,7 @@
         <div class="loading-text">Загрузка магии...</div>
     </div>
 
-    <audio id="bgMusic" loop>
+    <audio id="bgMusic" loop preload="none">
         <source src="hbd.mp3" type="audio/mpeg">
     </audio>
     <div class="music-toggle" id="musicToggle" title="Toggle Music">
