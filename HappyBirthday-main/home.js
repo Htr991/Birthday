@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // ===== CONFIGURATION - CUSTOMIZE THESE! =====
     // CUSTOMIZE: Set the birthday date (format: 'Month Day, Year HH:MM:SS')
-    const birthdayDate = new Date('December 09, 2025 00:00:00').getTime();
+    const birthdayDate = new Date('December 09, 2026 00:00:00').getTime();
 
     // CUSTOMIZE: Change this greeting message
     const greetingText = "Привет Принцесска! Ты одна из самых удивительных людей, которых я когда-либо знал! 💖";
