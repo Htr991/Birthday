@@ -91,7 +91,7 @@ function displayNewReason() {
                 ease: "elastic.out",
                 onComplete: () => {
                     // CUSTOMIZE: Change button text
-                    shuffleButton.textContent = "Continue to Timeline 💫";
+                    shuffleButton.textContent = "Готова?💫";
                     shuffleButton.classList.add('story-mode');
                     shuffleButton.addEventListener('click', () => {
                         gsap.to('body', {
