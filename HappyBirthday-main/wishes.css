@@ -264,3 +264,23 @@ h1 {
     * { cursor: auto !important; }
     .cursor, .custom-cursor { display: none !important; }
 }
+@media (hover: none) {
+    .reason-card:hover {
+        transform: none;
+    }
+
+    .gif-overlay {
+        position: static;
+        width: auto;
+        height: auto;
+        opacity: 1;
+        background: transparent;
+        margin-top: 0.5rem;
+    }
+
+    .gif-overlay img {
+        width: 130px;
+        max-width: 50%;
+        height: auto;
+    }
+}
